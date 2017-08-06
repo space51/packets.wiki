@@ -95,12 +95,12 @@
 
 | ID  | Name | desc |
 | --- | ---- | ---- |
-| [S00] | SVersionCheckPacket | |                           
-| [S02] | SCheckPacket | |                                  
-| [S03] | STransferServerPacket | |                         
-| [S04] | SUserPositionPacket | |                           
-| [S05] | SUserAppearancePacket | |                         
-| [S06] | SMoveHumanAckPacket | |                           
+| [S00](S00) | SVersionCheckPacket | |                           
+| [S02](S02) | SCheckPacket | |                                  
+| [S03](S03) | STransferServerPacket | |                         
+| [S04](S04) | SUserPositionPacket | |                           
+| [S05](S05) | SUserAppearancePacket | |                         
+| [S06](S06) | SMoveHumanAckPacket | |                           
 | [S07] | SDrawObjectsPacket | |                            
 | [S08] | SStatusPacket | |                                 
 | [S0A] | SMessagePacket | |                                
