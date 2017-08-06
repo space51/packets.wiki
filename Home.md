@@ -6,10 +6,10 @@
 
 | ID  | Name | desc |
 | --- | ---- | ---- |
-| [C00](../C00) | CVersionPacket | バージョン確認 |
-| [C02](../C02) | CNewUserPacket | 新規登録 |
-| [C03](../C03) | CLoginPacket | ログイン要求 |
-| [C04](../C04) | CNewUserInfoPacket | 新規ユーザ追加情報 |
+| [C00](C00) | CVersionPacket | バージョン確認 |
+| [C02](C02) | CNewUserPacket | 新規登録 |
+| [C03](C03) | CLoginPacket | ログイン要求 |
+| [C04](C04) | CNewUserInfoPacket | 新規ユーザ追加情報 |
 | [C05] | CBackPackPacket | 鞄関連 |
 | [C06] | CManufacturePacket | 製造関連 |
 | [C07] | CGetPacket | アイテム拾う |
